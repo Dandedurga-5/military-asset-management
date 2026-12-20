@@ -1,0 +1,31 @@
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+instance/
+*.db
+*.sqlite
+*.sqlite3
+
+# Node
+node_modules/
+dist/
+build/
+
+# IDE and logs
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db
+
+# Postman local settings
+.postman/
+# Postman local workspace settings
+postman/globals/
+postman/environments/
