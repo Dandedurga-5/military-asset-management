@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 
-const API = "http://127.0.0.1:5000";
+const API = "https://military-asset-management-1-sskk.onrender.com";
 
 function AuditLogs() {
   const token = localStorage.getItem("access_token") || "";

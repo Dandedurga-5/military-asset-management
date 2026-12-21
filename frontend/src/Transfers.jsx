@@ -1,8 +1,8 @@
 
 import { useEffect, useState } from "react";
 
-const API = "http://127.0.0.1:5000/api/transfers/";
-const ASSETS_API = "http://127.0.0.1:5000/api/assets/";
+const API = "https://military-asset-management-1-sskk.onrender.com/api/transfers/";
+const ASSETS_API = "https://military-asset-management-1-sskk.onrender.com/api/assets/";
 
 function Transfers() {
   const [transfers, setTransfers] = useState([]);

@@ -6,7 +6,7 @@ import Assignments from "./Assignments";
 import AuditLogs from "./AuditLogs";
 import "./App.css";
 
-const API = "http://127.0.0.1:5000";
+const API = "https://military-asset-management-1-sskk.onrender.com";
 
 function App() {
   const [token, setToken] = useState(

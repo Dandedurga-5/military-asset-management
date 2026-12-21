@@ -1,7 +1,7 @@
 
 import { useEffect, useState } from "react";
 
-const API = "http://127.0.0.1:5000/api/purchases/";
+const API = "https://military-asset-management-1-sskk.onrender.com/api/purchases/";
 
 function Purchases() {
   const [purchases, setPurchases] = useState([]);
@@ -45,7 +45,7 @@ function Purchases() {
     try {
       const [purchaseData, assetData] = await Promise.all([
         request(API),
-        request("http://127.0.0.1:5000/api/assets/"),
+        request("https://military-asset-management-1-sskk.onrender.com/api/assets/"),
       ]);
 
       setPurchases(
